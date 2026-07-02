@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Keerti 👋
 
-<!--
-**KeertiVardhanSinghCAD/KeertiVardhanSinghCAD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical CAD Designer passionate about creating parametric models, mechanical assemblies, and production-ready technical drawings.
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Mechanical Part Modeling
+- Assembly Design
+- Technical Drawings
+- Furniture CAD
+- Floor Plans
+- 3D Printable Models
+
+## Featured Projects
+
+- Steam Engine
+- Hand Crank Mechanism
+- Apartment Design
+- Storage Bed
+
+## Software
+
+- FreeCAD
+- TechDraw
+- Assembly Workbenches
+
+🚧 Portfolio website coming soon.
